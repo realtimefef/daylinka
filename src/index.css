@@ -10,25 +10,25 @@
   --font-sans: "Archivo Variable", ui-sans-serif, system-ui, "Segoe UI", sans-serif;
   --font-mono: ui-monospace, "Cascadia Code", "SFMono-Regular", Menlo, Consolas, monospace;
 
-  --color-ink: #0e1a2b;
-  --color-ink-2: #3a4658;
-  --color-ink-3: #5f6b7d;
-  --color-paper: #f2f4f6;
-  --color-surface: #ffffff;
-  --color-line: #dce1e7;
-  --color-line-soft: #e9edf1;
+  --color-ink: #351a3e;
+  --color-ink-2: #5b4a60;
+  --color-ink-3: #85758a;
+  --color-paper: #fff6ec;
+  --color-surface: #fffdf9;
+  --color-line: #eadfe8;
+  --color-line-soft: #f2e9ef;
 
-  --color-night: #1b2a6b;
-  --color-night-hover: #24378a;
-  --color-night-soft: #e8ebf7;
-  --color-night-deep: #111c4d;
+  --color-night: #351a3e;
+  --color-night-hover: #4a2651;
+  --color-night-soft: #f2e8f0;
+  --color-night-deep: #24102d;
   /* Filled backgrounds behind white text (primary buttons, avatars, selected chips).
      Same as night in light mode; darker than night in dark mode, where night is a text-safe blue. */
-  --color-night-fill: #1b2a6b;
+  --color-night-fill: #351a3e;
 
-  --color-dawn: #f2a93b;
-  --color-dawn-text: #8f5600;
-  --color-dawn-soft: #fdf1dc;
+  --color-dawn: #ff8069;
+  --color-dawn-text: #9b4137;
+  --color-dawn-soft: #ffebe5;
 
   /* Status — reserved for state, always shown with an icon or label */
   --color-good: #0ca30c;
@@ -54,9 +54,9 @@
 
   /* Theme-stable tokens: chrome stays dark (sidebar, rooms), scrim dims behind dialogs,
      ink-fixed is dark text for light fills (amber and white buttons) in either theme */
-  --color-chrome: #0e1a2b;
+  --color-chrome: #24102d;
   --color-scrim: rgb(14 26 43 / 0.45);
-  --color-ink-fixed: #0e1a2b;
+  --color-ink-fixed: #24102d;
 
   --radius-control: 8px;
   --radius-panel: 12px;
@@ -86,30 +86,30 @@
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --color-ink: #e7ebf3;
-  --color-ink-2: #b8c1d2;
-  --color-ink-3: #8a95aa;
-  --color-paper: #0b1324;
-  --color-surface: #111b30;
-  --color-line: #27344f;
-  --color-line-soft: #1b2741;
+  --color-ink: #f7edf7;
+  --color-ink-2: #d6c8da;
+  --color-ink-3: #ad9db2;
+  --color-paper: #1d1322;
+  --color-surface: #2a1d30;
+  --color-line: #47364d;
+  --color-line-soft: #3a2b40;
   /* night is used for text and lines in dark mode (>= 4.5:1 on every dark surface);
      night-fill and night-hover are the button blues behind white text (>= 5:1) */
-  --color-night: #8a9cf8;
-  --color-night-fill: #3d55d4;
-  --color-night-hover: #4a62e0;
-  --color-night-soft: #1d2950;
-  --color-night-deep: #070d26;
-  --color-dawn-text: #f6c46f;
-  --color-dawn-soft: #3b2d13;
+  --color-night: #ffb09e;
+  --color-night-fill: #6a3c70;
+  --color-night-hover: #7b4c82;
+  --color-night-soft: #39283f;
+  --color-night-deep: #120b16;
+  --color-dawn-text: #ffb2a2;
+  --color-dawn-soft: #482a30;
   --color-good-text: #63d47c;
   --color-good-soft: #10301b;
   --color-warn-text: #f5c95c;
   --color-warn-soft: #372b0f;
   --color-critical-text: #ff8f8f;
   --color-critical-soft: #3b1619;
-  --color-chrome: #070e1c;
-  --color-scrim: rgb(2 6 16 / 0.66);
+  --color-chrome: #120b16;
+  --color-scrim: rgb(20 8 24 / 0.68);
 }
 
 /* Width axis is the type personality: wide for headlines, condensed for clock digits */

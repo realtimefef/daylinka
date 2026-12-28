@@ -16,7 +16,7 @@ function dbPath() {
   const fromEnv = process.env.KAIRO_DB?.trim()
   if (fromEnv === ':memory:') return fromEnv
   if (fromEnv) return path.resolve(fromEnv)
-  return path.join(root, 'server', 'data', 'kairo.db')
+  return path.join(root, 'server', 'data', 'daylinka.db')
 }
 
 export const config = {
