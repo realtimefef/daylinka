@@ -60,7 +60,7 @@ export interface ProductLink extends SiteLink {
 
 export const PRODUCT_GROUPS: { title: ProductGroup; summary: string }[] = [
   { title: 'Work together', summary: 'Talk, meet, assign and report without switching apps.' },
-  { title: 'Keep running 24×7', summary: 'Compute that stays on, and bots that watch it for you.' },
+  { title: 'Keep running 24×7', summary: 'Compute that stays on, with bots that monitor your work.' },
   { title: 'Organize your life', summary: 'The personal side, next to the work.' },
 ]
 
