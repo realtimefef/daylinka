@@ -5,7 +5,7 @@ import { readFileSync, readdirSync, writeFileSync, existsSync } from 'node:fs'
 import path from 'node:path'
 
 const root = path.resolve(import.meta.dirname, '..')
-const SITE = (process.env.KAIRO_PUBLIC_URL || 'https://daylinka.com').replace(/\/+$/, '')
+const SITE = (process.env.KAIRO_PUBLIC_URL || 'https://daylinka-app.onrender.com').replace(/\/+$/, '')
 const read = (rel) => readFileSync(path.join(root, rel), 'utf8')
 const slugs = (text) => [...text.matchAll(/^\s+slug: '([^']+)'/gm)].map((m) => m[1])
 
