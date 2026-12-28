@@ -11,6 +11,7 @@
     "server": "node --watch --env-file-if-exists=.env server/index.ts",
     "dev:all": "concurrently -k -n web,api -c blue,magenta \"npm:dev\" \"npm:server\"",
     "build": "tsc -p tsconfig.json && vite build && node scripts/generate-sitemap.mjs",
+    "postinstall": "npm run build",
     "preview": "vite preview",
     "start": "node --env-file-if-exists=.env server/index.ts",
     "typecheck": "tsc -p tsconfig.json && tsc -p server/tsconfig.json",
