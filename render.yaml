@@ -22,7 +22,7 @@ services:
       - key: KAIRO_DB
         value: /var/data/daylinka.db
       - key: KAIRO_PUBLIC_URL
-        value: https://daylinka.com
+        value: https://daylinka-app.onrender.com
       - key: ANTHROPIC_API_KEY
         sync: false
     disk:
