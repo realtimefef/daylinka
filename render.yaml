@@ -1,0 +1,10 @@
+# Daylinka static marketing site. Add daylinka.com in your Render service settings
+# and copy the DNS records Render provides at your domain registrar.
+services:
+  - type: web
+    name: daylinka
+    runtime: static
+    buildCommand: echo "Publishing Daylinka"
+    staticPublishPath: .
+    domains:
+      - daylinka.com
