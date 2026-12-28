@@ -85,7 +85,7 @@ export function ComputeSection() {
         <div className="mt-14 grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)]">
           <div className="overflow-hidden rounded-[var(--radius-panel)] border border-white/10 bg-[#0a1238]">
             <div className="flex flex-wrap items-center gap-x-4 gap-y-1 border-b border-white/10 px-4 py-3 text-[13px]">
-              <span className="font-medium">price-watcher</span>
+              <span className="font-medium">price-monitor</span>
               <span className="flex items-center gap-1.5 text-[#9fe3c4]">
                 <CheckCircle2 className="size-3.5" aria-hidden />
                 Running for 6d 4h
