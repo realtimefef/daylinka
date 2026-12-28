@@ -20,7 +20,7 @@ export function Hero() {
           A calmer way to work and plan
         </div>
         <h1 className="display max-w-[14ch] text-[46px] text-ink sm:text-[64px] xl:text-[76px]">
-          Your work and day, in sync.
+          Your work and day, in sync
         </h1>
         <p className="mt-6 max-w-[54ch] text-[17.5px] leading-relaxed text-ink-2">
           Bring plans, people and projects into one clear space. Daylinka helps you organise the day, stay close to your team and keep important work moving.
