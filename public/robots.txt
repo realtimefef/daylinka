@@ -1,0 +1,11 @@
+# Daylinka: the public site is open to search engines; the app and API are private.
+User-agent: *
+Allow: /
+Disallow: /app
+Disallow: /room/
+Disallow: /desktop/
+Disallow: /api/
+Disallow: /login
+Disallow: /register
+
+Sitemap: https://daylinka.com/sitemap.xml
