@@ -18,11 +18,17 @@ The web app runs at `http://localhost:5173`; the API and realtime server run on 
 
 ## Deploy on Render
 
-This repository includes a Render Blueprint. In Render, choose **New → Blueprint**, connect this repository and deploy the `daylinka` web service.
+Daylinka is a **full-stack Node web service**, not a Render Static Site. Its Node server serves the compiled Vite frontend, REST API, and realtime WebSocket endpoint on the same port.
 
-The Blueprint builds the Vite app, starts the Node server, checks `/api/health`, and mounts a persistent disk at `/var/data` for the SQLite database. It uses Node 24 and the Singapore region.
+This repository includes a Render Blueprint that creates a service named **`daylinka-app`**. In Render, choose **New → Blueprint**, connect this repository, and apply the Blueprint. Do not reuse the old manually configured Static Site as the app server: a Static Site cannot run `npm start` or serve the API/WebSocket endpoints.
 
-After the first deploy, open the service's **Settings → Custom Domains** and follow Render's DNS instructions for `daylinka.com`. Render provisions HTTPS after the domain is verified. The configured 0.5 CPU / 512 MB web-service plan and persistent disk are paid Render resources.
+The Blueprint runs:
+
+- Build: `npm ci --include=dev && npm run build`
+- Start: `npm start`
+- Health check: `/api/health`
+
+It uses Node 24, the Singapore region, and a persistent disk mounted at `/var/data` for SQLite. Verify that the new `daylinka-app` service is healthy and its `.onrender.com` URL works before moving `daylinka.com` to that service in Render's **Settings → Custom Domains**. Render provisions HTTPS after the domain is verified. The configured 0.5 CPU / 512 MB web-service plan and persistent disk are paid Render resources.
 
 The assistant can use the built-in engine without an API key. Add `ANTHROPIC_API_KEY` in the Render Dashboard only to enable the optional Anthropic model.
 
