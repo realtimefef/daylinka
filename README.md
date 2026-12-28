@@ -2,7 +2,7 @@
 
 Daylinka is a workspace for your plans, people and projects.
 
-**Website:** https://daylinka.com  
+**Website:** https://daylinka-app.onrender.com  
 **Repository:** https://github.com/realtimefef/daylinka
 
 ## Run locally
@@ -28,7 +28,7 @@ The Blueprint runs:
 - Start: `npm start`
 - Health check: `/api/health`
 
-It uses Node 24, the Singapore region, and a persistent disk mounted at `/var/data` for SQLite. Verify that the new `daylinka-app` service is healthy and its `.onrender.com` URL works before moving `daylinka.com` to that service in Render's **Settings → Custom Domains**. Render provisions HTTPS after the domain is verified. The configured 0.5 CPU / 512 MB web-service plan and persistent disk are paid Render resources.
+It uses Node 24, the Singapore region, and a persistent disk mounted at `/var/data` for SQLite. The confirmed public URL is `https://daylinka-app.onrender.com`. Verify the web service is healthy before adding any custom domain in Render's **Settings → Custom Domains**. Render provisions HTTPS after the domain is verified. The configured 0.5 CPU / 512 MB web-service plan and persistent disk are paid Render resources.
 
 The assistant can use the built-in engine without an API key. Add `ANTHROPIC_API_KEY` in the Render Dashboard only to enable the optional Anthropic model.
 
