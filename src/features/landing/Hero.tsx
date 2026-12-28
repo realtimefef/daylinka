@@ -1,8 +1,7 @@
 import { CalendarDays, CheckCircle2, UsersRound } from 'lucide-react'
-import { DayDial, DIAL_RINGS } from '@/components/DayDial'
 import { Button, ButtonLink } from '@/components/ui'
-import { DEMO_DIAL } from './demoDial'
 import { useDemoEntry } from '@/features/site/useDemoEntry'
+import { HeroWorkspacePreview } from './HeroWorkspacePreview'
 
 const proof = [
   { icon: CalendarDays, text: 'A clearer plan for today' },
@@ -39,11 +38,7 @@ export function Hero() {
         </ul>
       </div>
       <div className="relative">
-        <DayDial
-          items={DEMO_DIAL}
-          rings={DIAL_RINGS}
-          caption={<p className="text-[12.5px] text-ink-3">A simple view of everything happening in your day.</p>}
-        />
+        <HeroWorkspacePreview />
       </div>
     </section>
   )
