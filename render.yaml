@@ -1,8 +1,10 @@
 # Daylinka full-stack web service (React/Vite + Node API + realtime WebSocket).
-# Create it in Render with New > Blueprint. Keep the persistent disk for SQLite data.
+# The existing manually-created Static Site cannot run the Node server.
+# Use New > Blueprint to create this separate Web Service, then migrate the
+# custom domain after the new service passes /api/health.
 services:
   - type: web
-    name: daylinka
+    name: daylinka-app
     runtime: node
     plan: 0.5c-512mb
     region: singapore
@@ -10,8 +12,6 @@ services:
     startCommand: npm start
     healthCheckPath: /api/health
     autoDeployTrigger: checksPass
-    domains:
-      - daylinka.com
     envVars:
       - key: NODE_VERSION
         value: "24"
