@@ -1,6 +1,6 @@
-/** Product name and public address. Change the domain here (and KAIRO_PUBLIC_URL on the server) if it ever moves. */
+/** Product name and public address. Update this with the public URL when the app moves. */
 export const BRAND = {
   name: 'Daylinka',
-  domain: 'daylinka.com',
-  url: 'https://daylinka.com',
+  domain: 'daylinka-app.onrender.com',
+  url: 'https://daylinka-app.onrender.com',
 } as const
