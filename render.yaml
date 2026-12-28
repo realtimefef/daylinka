@@ -1,10 +1,31 @@
-# Daylinka static marketing site. Add daylinka.com in your Render service settings
-# and copy the DNS records Render provides at your domain registrar.
+# Daylinka full-stack web service (React/Vite + Node API + realtime WebSocket).
+# Create it in Render with New > Blueprint. Keep the persistent disk for SQLite data.
 services:
   - type: web
     name: daylinka
-    runtime: static
-    buildCommand: echo "Publishing Daylinka"
-    staticPublishPath: .
+    runtime: node
+    plan: 0.5c-512mb
+    region: singapore
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeployTrigger: commit
     domains:
       - daylinka.com
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: NODE_ENV
+        value: production
+      - key: TZ
+        value: UTC
+      - key: KAIRO_DB
+        value: /var/data/daylinka.db
+      - key: KAIRO_PUBLIC_URL
+        value: https://daylinka.com
+      - key: ANTHROPIC_API_KEY
+        sync: false
+    disk:
+      name: daylinka-data
+      mountPath: /var/data
+      sizeGB: 1

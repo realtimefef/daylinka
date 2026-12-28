@@ -19,7 +19,7 @@ export function resolveTheme(mode: ThemeMode): ResolvedTheme {
 export function applyTheme(mode: ThemeMode) {
   const resolved = resolveTheme(mode)
   document.documentElement.dataset.theme = resolved
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', resolved === 'dark' ? '#0b1324' : '#1b2a6b')
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', resolved === 'dark' ? '#1d1322' : '#fff6ec')
 }
 
 export const useTheme = create<ThemeState>()(

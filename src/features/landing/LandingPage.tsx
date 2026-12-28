@@ -22,13 +22,13 @@ export default function LandingPage() {
   return (
     <>
       <Hero />
-      <ProductIndex />
+      <OrganizeSection />
       <MeetSection />
       <TeamSection />
       <ComputeSection />
-      <OrganizeSection />
-      <EnterpriseSection />
+      <ProductIndex />
       <PricingSection />
+      <EnterpriseSection />
       <FaqSection />
     </>
   )
