@@ -58,7 +58,7 @@ export function HeroWorkspacePreview() {
             <span className="text-[11px] font-medium text-ink-3">3 key moments</span>
           </div>
           <div className="flex flex-col">
-            {agenda.map((item) => ()
+            {agenda.map((item) => (
               <div key={item.time} className="grid grid-cols-[42px_minmax(0,1fr)_auto] items-center gap-2.5 border-t border-line-soft py-3 first:border-0 first:pt-1 last:pb-1 sm:grid-cols-[48px_minmax(0,1fr)_auto] sm:gap-3">
                 <span className="tnum text-[11px] font-semibold text-ink-3">{item.time}</span>
                 <div className="flex min-w-0 items-center gap-2.5">
