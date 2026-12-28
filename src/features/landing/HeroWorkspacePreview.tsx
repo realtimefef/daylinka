@@ -1,4 +1,4 @@
-import { ArrowUpRight, CalendarDays, Check, CheckCircle2, Clock3, UsersRound } from 'lucide-react'
+import { CalendarDays, Check, Clock3, UsersRound } from 'lucide-react'
 
 const stats = [
   { label: 'Tasks done', value: '08/10', note: '2 left', width: 'w-4/5', color: 'bg-[#1baf7a]' },
@@ -58,7 +58,7 @@ export function HeroWorkspacePreview() {
             <span className="text-[11px] font-medium text-ink-3">3 key moments</span>
           </div>
           <div className="flex flex-col">
-            {agenda.map((item, index) => (
+            {agenda.map((item) => ()
               <div key={item.time} className="grid grid-cols-[42px_minmax(0,1fr)_auto] items-center gap-2.5 border-t border-line-soft py-3 first:border-0 first:pt-1 last:pb-1 sm:grid-cols-[48px_minmax(0,1fr)_auto] sm:gap-3">
                 <span className="tnum text-[11px] font-semibold text-ink-3">{item.time}</span>
                 <div className="flex min-w-0 items-center gap-2.5">
@@ -87,9 +87,7 @@ export function HeroWorkspacePreview() {
             </div>
             <span className="text-[11px] text-ink-3">Your team, in sync</span>
           </div>
-          <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-night">
-            View workspace <ArrowUpRight className="size-3.5" aria-hidden />
-          </span>
+          <span className="text-[11px] font-medium text-ink-3">Shared workspace</span>
         </div>
       </div>
       <figcaption className="mt-4 text-center text-[12px] text-ink-3">A simple workspace preview, built around your day.</figcaption>
